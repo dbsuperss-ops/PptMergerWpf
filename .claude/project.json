@@ -1,0 +1,6 @@
+{
+  "name": "PptMergerWpf",
+  "description": "PowerPoint 병합 도구 (WPF)",
+  "type": "wpf",
+  "framework": "net8.0-windows"
+}
